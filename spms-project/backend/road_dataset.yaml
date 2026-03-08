@@ -1,0 +1,17 @@
+path: datasets/road_dataset
+
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: pothole
+  1: alligator_cracking
+  2: longitudinal_crack
+  3: transverse_crack
+  4: block_cracking
+  5: rutting
+  6: edge_break
+  7: raveling
+  8: joint_spalling
+  9: depression

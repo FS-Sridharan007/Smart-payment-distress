@@ -1,0 +1,128 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Logs
+*.log
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.iml
+
+# ===============================
+# Node / React / Vite
+# ===============================
+node_modules/
+frontend/node_modules/
+
+dist/
+build/
+.vite/
+
+.npm/
+.yarn/
+
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===============================
+# Environment Variables
+# ===============================
+.env
+.env.*
+frontend/.env*
+backend/.env*
+
+# ===============================
+# Jupyter
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Data / Large Files
+# ===============================
+*.csv
+*.tsv
+*.parquet
+
+# ===============================
+# ML Models / Weights
+# ===============================
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.pb
+*.h5
+*.ckpt
+*.joblib
+*.pkl
+*.pickle
+*.npz
+
+# ===============================
+# YOLO / Training Outputs
+# ===============================
+runs/
+
+# ===============================
+# Project Specific
+# ===============================
+
+# Datasets
+datasets/
+backend/datasets/
+
+# Trained models
+trained_models/
+backend/trained_models/
+
+# Uploads / temp
+uploads/
+tmp/
+backend/uploads/
+backend/tmp/
+
+# Cache
+.cache/
+
+# Local databases
+*.db
+*.sqlite3
+
+# MongoDB local data
+/data/
